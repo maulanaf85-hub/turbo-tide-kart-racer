@@ -1,0 +1,74 @@
+/* Turbo Tide Kart page frame: full-window stage, menu panels, big buttons. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #06283d; overflow: hidden; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  color: #ffffff;
+}
+#stage { position: relative; width: 100vw; height: 100vh; }
+#game-canvas {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  display: block; background: #0a5e7a;
+}
+.panel {
+  position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(560px, 92vw);
+  padding: 0 44px 34px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(4, 42, 66, 0.94), rgba(6, 70, 96, 0.94));
+  border: 4px solid #ffd23f;
+  border-radius: 26px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+.panel.hidden { display: none; }
+.flag-strip {
+  height: 26px; margin: 0 -44px 20px;
+  background:
+    repeating-conic-gradient(#111 0% 25%, #fff 0% 50%) 0 0 / 26px 26px;
+}
+#game-title {
+  font-size: 76px; line-height: 0.95; letter-spacing: 1px;
+  color: #ffd23f; text-shadow: 0 4px 0 #c2431f, 0 8px 22px rgba(0,0,0,0.5);
+  font-style: italic; font-weight: 900;
+}
+#game-title span { display: block; color: #2ee6c8; text-shadow: 0 4px 0 #0b6e5d, 0 8px 22px rgba(0,0,0,0.5); }
+#game-tagline {
+  margin: 14px 0 22px; font-size: 21px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; color: #c9f4ff;
+}
+button {
+  font: inherit; cursor: pointer; border: 0; border-radius: 999px;
+  padding: 16px 46px; font-size: 27px; font-weight: 900; letter-spacing: 1px;
+  color: #40260a; background: linear-gradient(180deg, #ffe45e, #ffb52e);
+  box-shadow: 0 6px 0 #c2431f, 0 12px 26px rgba(0,0,0,0.45);
+  transition: transform 0.08s ease, filter 0.08s ease;
+}
+button:hover { filter: brightness(1.07); transform: translateY(-2px) scale(1.02); }
+button:active { transform: translateY(3px); box-shadow: 0 2px 0 #c2431f; }
+#controls-list {
+  list-style: none; margin: 24px auto 4px; max-width: 430px;
+  font-size: 17px; line-height: 1.65; color: #e8fbff; text-align: left;
+}
+#controls-list b {
+  display: inline-block; min-width: 148px; color: #ffd23f;
+}
+#title-tip { margin-top: 16px; font-size: 15.5px; line-height: 1.5; color: #a8dcea; }
+#finish-heading {
+  font-size: 64px; font-style: italic; font-weight: 900; color: #ffd23f;
+  text-shadow: 0 4px 0 #c2431f, 0 8px 22px rgba(0,0,0,0.5);
+}
+#finish-summary { margin: 8px 0 18px; font-size: 23px; font-weight: 700; color: #c9f4ff; }
+#finish-results {
+  list-style: none; margin: 0 auto 24px; max-width: 380px;
+  font-size: 20px; font-weight: 700; text-align: left;
+}
+#finish-results li {
+  display: flex; justify-content: space-between; gap: 18px;
+  padding: 6px 14px; border-radius: 10px;
+}
+#finish-results li:nth-child(odd) { background: rgba(255,255,255,0.09); }
+#finish-results li.player-row { background: rgba(46,230,200,0.28); color: #eafffb; }
+#pause-screen h2 { font-size: 52px; font-style: italic; margin-bottom: 22px; color: #ffd23f; }
+#pause-screen button { display: block; margin: 12px auto; }

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Tide Kart — 8 Karts, 3 Laps, 6 Items, 1 Shortcut</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="800"></canvas>
+
+  <section id="title-screen" class="panel">
+    <div class="flag-strip" aria-hidden="true"></div>
+    <h1 id="game-title">TURBO TIDE<span>KART</span></h1>
+    <p id="game-tagline">8 karts &middot; 3 laps &middot; 6 items &middot; 1 shortcut</p>
+    <button id="start-race-button" type="button">&#9654; START RACE</button>
+    <ul id="controls-list">
+      <li><b>WASD / Arrows</b> drive</li>
+      <li><b>Shift / Space</b> drift, release for boost</li>
+      <li><b>E / Enter</b> use item</li>
+      <li><b>P</b> pause &middot; <b>R</b> restart</li>
+    </ul>
+    <p id="title-tip">Drift the hairpin, grab a glowing item box, and try the dirt
+      shortcut across the top of the island. Last place rolls the best items.</p>
+  </section>
+
+  <section id="finish-screen" class="panel hidden">
+    <div class="flag-strip" aria-hidden="true"></div>
+    <h2 id="finish-heading">YOU WIN!</h2>
+    <p id="finish-summary">1st place &middot; 1:24.60</p>
+    <ol id="finish-results"></ol>
+    <button id="race-again-button" type="button">&#8635; RACE AGAIN</button>
+  </section>
+
+  <section id="pause-screen" class="panel hidden">
+    <h2>PAUSED</h2>
+    <button id="resume-button" type="button">&#9654; RESUME</button>
+    <button id="restart-button" type="button">&#8635; RESTART RACE</button>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
